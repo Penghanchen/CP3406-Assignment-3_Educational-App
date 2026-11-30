@@ -1,0 +1,18 @@
+# Machine-specific configuration
+local.properties
+.idea/
+*.iml
+
+# Gradle, Kotlin and Android build output
+.gradle/
+.kotlin/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing material
+*.jks
+*.keystore

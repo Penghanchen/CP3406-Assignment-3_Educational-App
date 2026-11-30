@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather Folio</string>
+    <color name="launcher_background">#153F48</color>
+    <style name="Theme.WeatherFolio" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/launcher_background</item>
+        <item name="android:windowBackground">@color/launcher_background</item>
+        <item name="android:colorAccent">#125F65</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
